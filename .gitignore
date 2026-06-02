@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Downloaded videos and archives (large, regenerable)
+videos/
+*.zip
+
+# Playwright persistent browser profile created by the downloader
+.browser-data/
+
+# Local screenshots / scratch artifacts
+*.png
+
+# Plain (decrypted) cookies — keep secrets out of git
+cookies/cookies.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
